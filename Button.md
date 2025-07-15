@@ -27,7 +27,7 @@ Floating Button (circular):
 ### `<x-button>`
 
 - `variant` (string): Style variant of the button. Defaults to `solid`. Other example: `outline`.
-- `color` (string): Color theme, e.g. `primary` (default), `secondary`, `danger`, `success`, etc.
+- `color` (string): Color theme, e.g. `primary` (default), `secondary`, `inverse`, `info`, `danger`, `warning`, `success` etc.
 - `size` (string): Size of the button. Options: `sm`, `md` (default), `lg`.
 - `link` (string|null): If set, renders an `<a>` tag instead of a `<button>`, linking to this URL.
 - `loading` (string|bool|null): If truthy, shows a loading spinner and disables the button. Can bind to Livewire loading targets.
@@ -42,7 +42,7 @@ Floating Button (circular):
 A circular, square-aspect button ideal for floating action buttons with icon support.
 
 - `variant` (string): Style variant, default is `solid`.
-- `color` (string): Color theme (default `primary`).
+- `color` (string): Color theme, e.g. `primary` (default), `secondary`, `inverse`, `info`, `danger`, `warning`, `success` etc.
 - `size` (string): Size of the button. Options: `sm`, `md` (default), `lg`.
 - `link` (string|null): If set, renders an `<a>` tag instead of a `<button>`.
 - `loading` (string|bool|null): Shows a spinner and disables button when true.
