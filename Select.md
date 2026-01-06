@@ -91,7 +91,7 @@ The Select.Multiple component is a custom multi-select dropdown built with Alpin
 - `selectAllText` (string, default: Select All)  
   Text shown to select all options
 
-- `deselectAllText` (string, default: Deselect All)
+- `deselectAllText` (string, default: Deselect All)  
   Text shown to deselect all options
 
 ## Overview
