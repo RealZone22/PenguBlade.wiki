@@ -47,15 +47,13 @@ The Select.Multiple component is a custom multi-select dropdown built with Alpin
 <x-select.multiple
     label="Skills"
     tooltip="Select your skills"
-    :options="[
-        ['value' => '1', 'label' => 'PHP'],
-        ['value' => '2', 'label' => 'JavaScript'],
-        ['value' => '3', 'label' => 'Python'],
-    ]"
     wire:model="selectedSkills"
     required
-    hint="Select one or more skills"
-/>
+    hint="Select one or more skills">
+    <option value="1">Option One</option>
+    <option value="2">Option Two</option>
+    <option value="3">Option Three</option>
+</x-select.multiple>
 ```
 
 > [!WARNING]
@@ -63,13 +61,10 @@ The Select.Multiple component is a custom multi-select dropdown built with Alpin
 
 ## Props (Multiple Select)
 
-- `options` (array)  
-  Array of option objects with `value` and `label` keys to populate the dropdown list.
-
 - `label` (string|null)  
   Optional label displayed above the multi-select button.
 
-- `placeholder` (string|null)  
+- `placeholder` (string, default: Select options...)  
   Placeholder text shown inside the button when no options are selected.
 
 - `uuid` (string|null)  
@@ -92,6 +87,12 @@ The Select.Multiple component is a custom multi-select dropdown built with Alpin
 
 - `selectedOptions` (array)  
   Initial array of selected values (used if not using Livewire).
+
+- `selectAllText` (string, default: Select All)  
+  Text shown to select all options
+
+- `deselectAllText` (string, default: Deselect All)
+  Text shown to deselect all options
 
 ## Overview
 
