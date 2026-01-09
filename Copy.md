@@ -22,6 +22,9 @@ The Copy component renders a button that copies a given text to the clipboard wh
 - `tooltip` (string|null)  
   Tooltip text shown on hover over the copy button.
 
+- `hint` (string|null)  
+  Hint text shown under the copy button
+
 ## Overview
 
 This Copy component provides a simple interactive button to copy specified text to the user’s clipboard. It uses Alpine.js to manage the copy action and state, switching icons to confirm successful copying. The component is accessible and styled with Tailwind CSS, supporting customizable icons and optional tooltips.
