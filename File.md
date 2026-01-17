@@ -5,7 +5,7 @@ The File component renders a styled file input field with optional label, hint, 
 ## Example Usage
 
 ```blade
-<x-file label="Upload Document" required tooltip="Select a file to upload" />
+<x-file label="Upload Document" required tooltip="Select a file to upload" max-size="2048"/>
 ```
 
 ## Props
@@ -24,6 +24,9 @@ The File component renders a styled file input field with optional label, hint, 
 
 - `tooltip` (string|null)  
   Tooltip text shown on hover over the file input.
+
+- `maxSize` (int|null)  
+  The max. file size in KB
 
 ## Overview
 
