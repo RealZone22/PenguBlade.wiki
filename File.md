@@ -5,7 +5,7 @@ The File component renders a styled file input field with optional label, hint, 
 ## Example Usage
 
 ```blade
-<x-file label="Upload Document" required tooltip="Select a file to upload" max-size="2048"/>
+<x-file label="Upload Document" required tooltip="Select a file to upload" max-size="2048" show-progress/>
 ```
 
 ## Props
@@ -21,6 +21,9 @@ The File component renders a styled file input field with optional label, hint, 
 
 - `showValidation` (bool, default: true)  
   Enables or disables display of validation error messages below the input.
+
+- `showProgress` (bool, default: false)  
+  Enables or disables the upload progress bar
 
 - `tooltip` (string|null)  
   Tooltip text shown on hover over the file input.
