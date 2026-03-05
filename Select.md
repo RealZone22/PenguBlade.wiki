@@ -59,6 +59,9 @@ The Select.Multiple component is a custom multi-select dropdown built with Alpin
 > [!WARNING]
 > For multiple select, `wire:model` must be bound to an array property initialized in your Livewire component.
 
+> [!NOTE]
+> Currently only `wire:model` and `wire:model.live` have been tested
+
 ## Props (Multiple Select)
 
 - `label` (string|null)  
